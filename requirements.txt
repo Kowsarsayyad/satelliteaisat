@@ -1,0 +1,10 @@
+streamlit>=1.18
+numpy
+pandas
+Pillow
+opencv-python-headless
+gTTS
+requests
+fpdf
+groq
+statsmodels
